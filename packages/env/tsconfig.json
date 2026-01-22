@@ -1,0 +1,3 @@
+{
+  "extends": "@gohealthy/config/tsconfig.base.json"
+}
